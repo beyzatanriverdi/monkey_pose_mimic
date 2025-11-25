@@ -26,7 +26,7 @@ Kamera önünde verdiğiniz pozları algılayan ve ekrandaki maymun karakteriyle
 ### 2. Projeyi indirin
 ```bash
 git clone https://github.com/beyzatanriverdi/monkey_pose_mimic
-cd monkey-pose-mimic
+cd monkey_pose_mimic
 ```
 
 ### 3. Kütüphaneleri yükleyin
@@ -40,7 +40,7 @@ py -3.12 -m pip install opencv-python mediapipe PyQt5 numpy
 
 **Kolay yol:**
 ```bash
-calistir.bat
+.\calistir.bat
 ```
 
 **Manuel:**
